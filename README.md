@@ -1,6 +1,9 @@
-# myapp
+# MyFlutterApp
 
 A new Flutter project.
+Following the basic training flutter video by fireship
+https://www.youtube.com/watch?v=1xipg02Wu8s&t=511s 
+
 
 ## Getting Started
 

@@ -15,16 +15,19 @@ class MyApp extends StatelessWidget {
           backgroundColor: Colors.green,
 
           title: const Text("Paul's first App"),),
-        body: Center(
-          child: SizedBox(
-            child: Padding(
-              child: const Text("Yo Yo Yo"),
-              padding: const EdgeInsets.all(0),
-              
+        body: Row(
+          crossAxisAlignment: CrossAxisAlignment.center,
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+          
+          children: [
+            Expanded(
+            flex: 4,
+            child: Icon(Icons.backpack),
             ),
-            height: 50,
-            width: 100,
-          ),
+            Icon(Icons.boy),
+            Icon(Icons.enhance_photo_translate),
+            Icon(Icons.nature)
+          ],
         ),
 
       ),
